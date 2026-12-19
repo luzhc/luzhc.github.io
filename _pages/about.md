@@ -22,7 +22,7 @@ Prior to joining GMU, I was an Assistant Professor at [the Department of Compute
 
 ---
 
-I am looking for talented and highly motivated PhD students and RAs/interns who are interested in social computing and computational social science to join [DEER Lab](https://deerlab.vercel.app/) at **George Mason University**, starting in 2025. 
+I am looking for talented and highly motivated PhD students and RAs/interns who are interested in social computing and computational social science to join [DEER Lab](https://deerlab22030.github.io/deerlab/) at **George Mason University**. 
 
 If you are interested in working with me, please send me an email with your CV. If you are already enrolled in the GMU-CS program (undergrad or MS) and want to do research in my lab, please feel free to reach out.
 
