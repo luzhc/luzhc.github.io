@@ -15,11 +15,11 @@ I mentor graduate and undergraduate students, who are passionate about inventing
 
 ## PhD Students at George Mason University
 
-Junjie Ma
+[Shiwei Hong](https://shiwei-hong.github.io/)
+
+[Junjie Ma](https://mjj5444845.github.io/jeffrey-wiki/)
 
 [Haichang Li](https://haichang.li)
-
-Shiwei Hong
 
 Weisen Zhao
 
@@ -27,8 +27,6 @@ Dhiman Goswami (co-advised with Sanchari Das)
 
 
 ## PhD Students at City University of Hong Kong
-
-[Huanchen Wang](https://wanghchen.github.io/) (co-advised with Yuxin Ma)
 
 Zhiyang Wu (co-advised with Chen Liu)
 
@@ -48,6 +46,8 @@ Yu Zhang
 [Piaohong Wang](https://sites.google.com/view/wamgpiaohong/homepage) (co-advised with Jiawei Ma)
 
 Jian Ma (co-advised with Kede Ma)
+
+[Huanchen Wang](https://wanghchen.github.io/) (co-advised with Yuxin Ma)
 
 ## Alumni Research Assistants/Interns
 
