@@ -19,7 +19,7 @@ I mentor graduate and undergraduate students, who are passionate about inventing
 
 [Junjie Ma](https://mjj5444845.github.io/jeffrey-wiki/)
 
-[Haichang Li](https://haichang.li)
+Haichang Li
 
 Weisen Zhao
 
